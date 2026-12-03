@@ -16,7 +16,7 @@ import copy
 # NOTE: The robot I.P. is required.
 ROBOT_IP = "10.1.1.31"
 crx10 = robot(ROBOT_IP)
-crx10.set_speed(90) # mm per second
+crx10.set_speed(150) # mm per second
 
 
 # Example : Moving to a hardcoded joint position.
@@ -33,12 +33,12 @@ RECALIBRATION_POSITION = JointPosition(
 
 # Example : Moving to a hardcoded cartesian position.
 EXAMPLE_CART_1 = CartesianPosition(
-    X=740,
-    Y=-150,
-    Z=550,
-    W=-179,
-    P=0,
-    R=0
+    x=740,
+    y=-150,
+    z=550,
+    w=-179,
+    p=0,
+    r=0
 ).move_to(crx10)
 
 

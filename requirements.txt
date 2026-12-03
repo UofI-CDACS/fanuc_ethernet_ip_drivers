@@ -1,1 +1,3 @@
 pycomm3
+pypylon
+opencv-python
